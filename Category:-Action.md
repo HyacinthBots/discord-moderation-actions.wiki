@@ -1,6 +1,6 @@
 ## Base Options
 **Actions with the main category `Action` all have the same base options for configuring the action.**
-* `sendDm` - Whether to dm the user about the action or not. Defaults to `false` in all actions
+* `sendDm` - Whether to dm the user about the action or not. Defaults to `true` in all actions
 * `sendActionLog` - Whether to send an action log message in a given channel. Defaults to `true` in all actions
 * `reason` - The reason for the action. Defaults to `No reason provided` in all actions
 * `loggingChannel` - The channel to send action logs too. Redundant is `sendActionLog` is false
