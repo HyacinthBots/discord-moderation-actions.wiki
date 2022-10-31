@@ -5,9 +5,9 @@
 * `reason` - The reason for the action. Defaults to `No reason provided` in all actions
 * `loggingChannel` - The channel to send action logs too. Redundant is `sendActionLog` is false
 * `logPublicly` - Whether to send a public log message in the channel the command was run in. Defaults to `false` in all actions
-* `dmResult` - The result of attempting to DM the user. Returns a `DmResult` enum ordinal.
-* `publicLogResult` - The result of attempting to send a public log to the current channel. Returns a `PublicActionLogResult` enum ordinal
-* `privateLogResult` - The result of attempting to send a private log to the specified `loggingChannel`. Returns a `PrivateLogResult` enum ordinal
+* `dmResult` - The result of attempting to DM the user. Returns a [DmResult](https://github.com/NoComment1105/discord-moderation-actions/wiki/Results#dm-results) enum ordinal.
+* `publicLogResult` - The result of attempting to send a public log to the current channel. Returns a [PublicLogResult](https://github.com/NoComment1105/discord-moderation-actions/wiki/Results#public-log-results) enum ordinal
+* `privateLogResult` - The result of attempting to send a private log to the specified `loggingChannel`. Returns a [PrivateLogResult](https://github.com/NoComment1105/discord-moderation-actions/wiki/Results#private-log-results) enum ordinal
 * `hasLogChannelPerms` - Whether the bot has the required permissions to send a message in the log channel. This should be provided with a custom check. If it is left null, nothing changes in the logging, it will try to log and throw an exception if there is an error
 
 **Logging Configs:**
