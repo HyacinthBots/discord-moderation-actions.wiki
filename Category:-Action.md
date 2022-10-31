@@ -8,6 +8,7 @@
 * `dmResult` - The result of attempting to DM the user. Returns a `DmResult` enum ordinal.
 * `publicLogResult` - The result of attempting to send a public log to the current channel. Returns a `PublicActionLogResult` enum ordinal
 * `privateLogResult` - The result of attempting to send a private log to the specified `loggingChannel`. Returns a `PrivateLogResult` enum ordinal
+* `hasLogChannelPerms` - Whether the bot has the required permissions to send a message in the log channel. This should be provided with a custom check. If it is left null, nothing changes in the logging, it will try to log and throw an exception if there is an error
 
 **Logging Configs:**
 * `dmEmbed` - An embed builder function for creating the DM embed
